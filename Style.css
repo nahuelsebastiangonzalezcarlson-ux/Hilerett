@@ -1,0 +1,42 @@
+#Titulo {
+    color:pink
+}
+
+/* El hashgtag y el punto simbolizan ID y Class en ese orden, la P representa el tipo de texto en html*/ 
+
+p.Texto {
+
+    color: green;
+}
+p.Especial {color:aqua}
+div p {color:brown}
+div h2, div h3 {color:chartreuse}
+
+/* El hecho de poner div significa que en html ese h2, 3 está dentro de una división*/ 
+
+* {font-size: 24px;
+color: black;
+
+/* Los colores se pueden preguntar como "valores RGB, representando los números presentes para especificar el tono*/  
+
+.Nahuel {
+    
+    border-style:solid;
+    border-color:blueviolet;
+    border-radius: 5px;
+    border-width: 5px;
+}
+/*Existen muchos estilos de border: Solid, Dotted, dashed, double, none, hiden. 
+Estos se aplican en 3d:  groove, ridge, inset, outset*/ 
+#ackround {
+    background-color: rgb(250, 0, 0,);
+
+/* la cuarta linea en rgb marca la transparencia de, 
+en este caso, el fondo. Opacity por su parte cambia la transparencia de todo
+texto incluido */
+
+background: url(img/Kaiser.jpg) repeat-y center bottom;
+height:400px;
+opacity: 0.5;
+background-size:700px 400px;
+}

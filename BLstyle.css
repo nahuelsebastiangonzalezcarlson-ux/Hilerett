@@ -1,0 +1,29 @@
+Body {
+
+    background-image: url(Img/newbluelockfondo.png);
+    background-repeat: no-repeat;
+    background-position: center top;
+    height: 800px;
+    
+
+}
+
+
+#Titulo { 
+    text-align:center;
+    color: beige;
+    background-color: rgba(255, 2, 2, 0.5);
+    width: 1340px;
+}
+.subtexto {
+    background-color: rgba(2, 204, 255, 0.548);
+    text-align: center;
+    color: beige;
+    width: 1340;
+}
+#Kaiser {
+    color: aliceblue;
+    background-color:rgba(63, 63, 241, 0.349);
+    text-align: center;
+
+}
